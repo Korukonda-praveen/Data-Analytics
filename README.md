@@ -4,7 +4,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-Database-orange?logo=mysql&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?logo=numpy&logoColor=white)
-![Commits](https://img.shields.io/badge/Commits-80%2B-brightgreen)
+![Commits](https://img.shields.io/badge/Commits-90%2B-brightgreen)
 
 A structured, end-to-end repository documenting my hands-on journey in **Data Analytics**. This workspace brings together core programming fundamentals, Object-Oriented Programming (OOP), relational database design, statistical probability modeling, and exploratory data analysis (EDA) with visual storytelling.
 
