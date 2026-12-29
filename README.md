@@ -9,6 +9,8 @@
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboards-F2C811?logo=powerbi&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-Version%20Control-181717?logo=github&logoColor=white)
 ![Commits](https://img.shields.io/badge/Commits-125%2B-brightgreen?logo=github&logoColor=white)
+
+
 A hands-on **Data Analytics Learning & Practice Repository** documenting my continuous learning and practical implementation of data analytics concepts.
 
 This repository brings together Python programming, Object-Oriented Programming (OOP), Excel, MySQL, statistics, data cleaning, exploratory data analysis (EDA), data visualization, and interactive Power BI dashboards.
